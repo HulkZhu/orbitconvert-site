@@ -13,5 +13,5 @@ h1{font-size:clamp(40px,6vw,82px);letter-spacing:-.045em;line-height:1.12;margin
 p{color:var(--sub);max-width:660px;margin:22px auto;font-size:clamp(17px,2vw,22px);text-wrap:pretty}
 .button{display:inline-block;background:#006ad3;color:white;text-decoration:none;border-radius:28px;padding:10px 24px;margin:6px}
 figure{margin:50px auto 0}figure img{display:block;width:100%;border-radius:18px;border:1px solid var(--line)}figcaption,small{color:var(--sub);display:block;margin:12px}
-footer{border-block:1px solid var(--line);font-size:14px;color:var(--sub)}footer a{margin-left:auto}
+footer{border-block:1px solid var(--line);font-size:14px;color:var(--sub)}footer div{flex-wrap:wrap}footer a{color:inherit}
 @media(max-width:430px){nav{font-size:14px}.brand{font-size:15px}.brand img{width:24px}}
