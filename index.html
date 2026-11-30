@@ -2,7 +2,7 @@
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>从访达直接转换文件 · OrbitConvert</title><link rel="icon" href="./favicon.ico?v=6">
 <link rel="icon" href="./favicon-light.png?v=6" type="image/png" media="(prefers-color-scheme: light)">
-<link rel="icon" href="./favicon-32.png?v=6" type="image/png" media="(prefers-color-scheme: dark)"><link rel="stylesheet" href="./style.css"><link rel="apple-touch-icon" href="./orbitconvert-icon.png"></head>
+<link rel="icon" href="./favicon-32.png?v=6" type="image/png" media="(prefers-color-scheme: dark)"><link rel="stylesheet" href="./style.css"><link rel="apple-touch-icon" href="./orbitconvert-icon.png"><link rel="stylesheet" href="./wheel.css"><script defer src="./wheel.js"></script></head>
 <body><header><nav><a class="brand" href="./index.html"><img src="./orbitconvert-icon.png" alt="">OrbitConvert</a><a href="./index.html" aria-current="page">概览</a><a href="./download/index.html">下载</a><a href="https://support.orbitconvert.tech/">技术支持</a><label class="language" title="选择语言">
 <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5h13M8.5 2v3M12.5 5c-1 5-4.5 9-9 12M5 8c1.2 3 3.5 5.3 6.3 7M13 21l4.5-11 4.5 11M15 17h5"/></svg>
 <svg aria-hidden="true" viewBox="0 0 12 8" width="12" height="8" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m1 1 5 5 5-5"/></svg>
@@ -10,4 +10,4 @@
 <option lang="zh-CN" value="index.html" selected>简体中文</option>
 <option lang="en" value="en.html">English</option>
 </select></label></nav></header>
-<main><h1>从访达直接转换文件</h1><p>拖起文件，按住 Control + Option，在圆盘上选好目标格式，松手即可转换。</p><a class="button" href="./download/index.html">查看下载信息</a><img src="format-wheel.png" width="320" height="320" style="display:block;width:min(100%,360px);height:auto;margin:48px auto 0" alt="PNG 格式选择圆盘"></main><footer><div>© 2026 Chenghao Zhu <a href="https://support.orbitconvert.tech/privacy.html">隐私政策</a></div></footer></body></html>
+<main class="home"><div class="intro"><h1>从访达直接转换文件</h1><p>拖起文件，按住 Control + Option，在圆盘上选好目标格式，松手即可转换。</p><a class="button" href="./download/index.html">查看下载信息</a></div><div class="explorer"><div class="dial"><canvas width="440" height="440"><button class="sector" type="button">照片</button><button class="sector" type="button">文档</button><button class="sector" type="button">RAW</button><button class="sector" type="button">音频</button><button class="sector" type="button">视频</button><button class="sector" type="button">压缩包</button></canvas></div><div class="details"><h2>选择文件类型</h2><label for="source">源文件格式</label><select id="source"></select><h3 id="output-label">可转换为</h3><div id="outputs" aria-live="polite"></div></div></div></main><footer><div>© 2026 Chenghao Zhu <a href="https://support.orbitconvert.tech/privacy.html">隐私政策</a></div></footer></body></html>
